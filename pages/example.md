@@ -17,8 +17,8 @@ pageSettings:
 pageTheme:
   primaryColor: '#454040'
   secondaryColor: '#ffffff'
-  highlightColor: '#9c5454'
-  auxiliaryColor: '#3f3899'
+  highlightColor: '#12493c'
+  auxiliaryColor: '#86c051'
   displayFont: ''
   textFont: ''
   spacingPatterns:
@@ -26,6 +26,8 @@ pageTheme:
       mobile: '10'
       tablet: '11'
       desktop: '12'
+pageInclude: null
+modules: []
 components:
   - type: Group
     id: Grupo 01
@@ -49,7 +51,7 @@ components:
         paddingTop: true
         paddingBottom: true
         layout: text-bigger
-        title: 'BLOCO: COLUMN STICKY _ LAYOUT: TEXT-BIGGER!!@'
+        title: 'BLOCO: TESTE OBSERVATÓRIO DAS COMUNIDADES'
         components:
           - type: Spacer
             desktop: 800px
@@ -58,9 +60,15 @@ components:
           - type: Text
             hasDropCap: false
             content: |-
-              Bloco: Column Sticky_Background: Video_Overlay: Dark_Padding: Top + Bottom_Bloco Spacer: 800px_Bloco: Text_Content_Fonte: Paragraph_Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.
+              O Observatório das Comunidades é um espaço institucional da Defensoria Pública do Estado de São Paulo dedicado ao acolhimento, análise e encaminhamento de demandas coletivas provenientes de comunidades urbanas da capital.
 
-              Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt_Bloco Spacer: 150px.
+              Vinculado à Divisão de Atendimento Inicial Especializado ao Público e subordinado à Segunda Subdefensoria Pública-Geral, o Observatório tem como propósito aprimorar o atendimento inicial de casos relacionados a conflitos fundiários, habitação e urbanismo, garantindo um acolhimento qualificado, ágil e sensível às especificidades das coletividades em situação de vulnerabilidade social.
+
+              O Observatório busca fortalecer o diálogo com as comunidades, promovendo soluções extrajudiciais, prevenindo litígios e subsidiando a atuação das unidades competentes da Defensoria Pública. O órgão atua também no monitoramento e na análise de políticas públicas urbanas, contribuindo para a construção de estratégias institucionais baseadas em dados e para a formulação de propostas que ampliem o acesso à justiça e aos direitos fundamentais.
+
+              Além de receber e organizar as demandas coletivas, o Observatório das Comunidades desenvolve ações de educação em direitos, elabora relatórios e diagnósticos sobre os territórios atendidos, e promove articulação com órgãos públicos, movimentos sociais e universidades.
+
+              Sua atuação reflete o compromisso da Defensoria Pública com a promoção da dignidade humana, a justiça social e a defesa dos grupos vulneráveis, alinhando-se aos Objetivos de Desenvolvimento Sustentável da Agenda 2030 da ONU.
           - type: Spacer
             desktop: 100px
             tablet: 100px
@@ -78,7 +86,7 @@ components:
     bgColor: Secondary
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: none
     components:
       - type: Column
         txtColor: ''
@@ -141,7 +149,7 @@ components:
     bgColor: Highlight
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: none
     components:
       - type: ColumnSticky
         txtColor: ''
@@ -178,7 +186,7 @@ components:
     bgColor: Secondary
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: none
     components:
       - type: Columns
         paddingTop: false
@@ -236,7 +244,7 @@ components:
     backgroundMedia:
       - type: backgroundImage
         imgSrc: /uploads/expulsion-san-marcos.jpg
-    overlay: ''
+    overlay: none
     components:
       - type: ColumnSticky
         txtColor: ''
@@ -262,7 +270,7 @@ components:
     bgColor: Secondary
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: dark
     components:
       - type: Columns
         paddingTop: false
@@ -353,7 +361,7 @@ components:
     bgColor: Primary
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: dark
     components:
       - type: Slider
         slides:
@@ -375,7 +383,7 @@ components:
     bgColor: Secondary
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: light
     components:
       - type: Columns
         paddingTop: false
@@ -522,7 +530,7 @@ components:
     bgColor: Secondary
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: light
     components:
       - type: Columns
         paddingTop: false
@@ -655,7 +663,7 @@ components:
     bgColor: Primary
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: none
     components:
       - type: ChartPercentage
         chartPercentageTitle: 'Bloco: Chart Percentage _ Title'
@@ -715,7 +723,7 @@ components:
     bgColor: Secondary
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: none
     components:
       - type: Column
         paddingTop: false
@@ -747,7 +755,7 @@ components:
     bgColor: Secondary
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: none
     components:
       - type: Compare
         imageLeft: /uploads/map.png
@@ -1037,7 +1045,12 @@ components:
     showInMenu: true
     animations: true
     txtColor: Secondary
+    customTxtColor: ''
     bgColor: Primary
+    customBgColor: ''
+    backgroundMedia: []
+    overlay: none
+    ctaMedia: []
     ctaText: 'Bloco: CTA_CTA Text_Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.'
     highlightedText: Sed ut perspiciatis unde omnis iste natus error
     link:
@@ -1057,7 +1070,7 @@ components:
     bgColor: Secondary
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: none
     components:
       - type: Columns
         paddingTop: true
@@ -1165,7 +1178,7 @@ components:
     bgColor: Secondary
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: none
     components:
       - type: VideoEmbed
         wideVideo: false
@@ -1180,16 +1193,19 @@ components:
           - image: /uploads/Captura de Tela-20241220083834-158x147.png
             link:
               url: '#'
+              target: ''
               customTarget: ''
               title: ''
           - image: /uploads/Captura de Tela-20241220084024-224x105.png
             link:
               url: '#'
+              target: ''
               customTarget: ''
               title: ''
           - image: /uploads/Captura de Tela-20241220084110-267x93.png
             link:
               url: '#'
+              target: ''
               customTarget: ''
               title: ''
       - type: CardsCall
@@ -1237,7 +1253,7 @@ components:
     bgColor: Secondary
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: none
     components:
       - type: Column
         paddingTop: false
@@ -1276,6 +1292,7 @@ components:
     customBgColor: '#d78989ff'
     backgroundMedia: []
     overlay: ''
+    ctaMedia: []
     ctaText: Este é um exemplo de CTA com **layout de texto** e cor de destaque (Highlight). O texto destacado aparece à esquerda e o conteúdo à direita.
     highlightedText: CTA Texto Simples
     link:
@@ -1298,6 +1315,7 @@ components:
     ctaMedia:
       - type: ctaImage
         src: /uploads/casa_afonso_sardinha.jpg
+        externalUrl: ''
     ctaText: Este é um exemplo de CTA com **layout de mídia** — a imagem aparece à esquerda e o texto com botão à direita.
     highlightedText: ''
     link:
@@ -1319,6 +1337,7 @@ components:
       - type: backgroundImage
         imgSrc: /uploads/group-bg.png
     overlay: dark
+    ctaMedia: []
     ctaText: Este é um exemplo de CTA com **imagem de background**, overlay escuro e texto claro sobreposto. Demonstra a integração com `backgroundMedia` e `overlay`.
     highlightedText: CTA com Background
     link:
