@@ -1,7 +1,7 @@
 ---
 standalone: true
 title: Example
-slug: example
+slug: home
 projeto: ''
 pageSettings:
   language: pt-BR
